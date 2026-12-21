@@ -39,6 +39,12 @@ Rancangan bot Discord untuk guild gaming: cari teman party, catat achievement, d
 /achievement lihat member:[@nama]
 ```
 
+## 📸 Preview
+
+![Preview Guild Hall Bot](docs/preview-guild-hall-bot.png)
+
+<sub>Keluaran nyata dari `ls -R src` & `python src/party_finder.py`.</sub>
+
 ## Roadmap
 
 - [ ] Daftar slash command lengkap
