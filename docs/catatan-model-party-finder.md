@@ -18,7 +18,7 @@ Model dibangun dari dua `dataclass` sederhana tanpa dependensi eksternal:
 |---|---|---|---|
 | `user_id` | `int` | - | ID unik pengguna; dipakai untuk mencegah duplikat |
 | `nama` | `str` | - | Nama tampilan anggota |
-| `peran` | `str` | `"anggota"` | Contoh nilai: `hunter`, `support`, `tank` |
+| `peran` | `str` | `"anggota"` | Teks bebas; contoh di kode: `hunter`, `support` |
 
 ## Struktur `Party`
 
